@@ -1,0 +1,12 @@
+# --- runtime ---
+fastapi>=0.109.0
+uvicorn[standard]
+torch
+pydantic
+
+# --- model ---
+transformers>=4.48.0
+
+# --- dev / test ---
+pytest
+httpx

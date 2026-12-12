@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# venv
+.venv/
+venv/
+
+# Hugging Face model cache (if pointed at repo)
+.cache/
+hf_cache/
+models/*.bin
+models/*.safetensors
+
+# Env / secrets
+.env
+
+# Benchmark raw output (keep summarized results in results/, ignore raw dumps)
+benchmarks/raw/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Personal, career-framed context — not for the public repo
+CLAUDE.local.md
+role-fit/
+INFERENCE_PROJECT_PLAN.md
+INTERVIEW_ALIGNMENT.md
+SKILL_GAPS_AND_RESOURCES.md
